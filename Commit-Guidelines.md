@@ -12,6 +12,6 @@ We use keywords at the beginning of every commit title to indicate the primary c
 ***
 Branch-names:
 
-[Module]/[Feature](/Detail)
+[Module]/[Feature]/(Detail)
 
 e.g. HUD/Compass/texture
